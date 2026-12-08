@@ -13,7 +13,7 @@ Monte a automação "comentou a palavra → resposta pública → Direct → cap
    - post já publicado: `listar_posts` e o `id` em `mediaIds`;
    - post agendado no Lilifunnels (ainda não publicado): o `id` que `publicar_instagram` devolveu, ou de `listar_publicacoes`, em `publicacoesAgendadas`. Quando o post sair, o Lilifunnels liga a automação ao post sozinho; até lá ela não dispara;
    - todos os posts: `qualquerPublicacao=true`, só se o usuário pedir.
-3. `listar_listas`: escolha a lista onde o lead entra quando deixar o e-mail.
+3. `listar_listas`: escolha a lista onde o lead entra quando deixar o e-mail. Se nenhuma servir, ofereça criar uma com `criar_lista` (mostre o nome e espere o "sim").
 
 ## Regras
 - **Sempre** inclua a resposta pública no comentário com **3 variações** (estratégia aleatória), para nenhum comentário ficar sem resposta.

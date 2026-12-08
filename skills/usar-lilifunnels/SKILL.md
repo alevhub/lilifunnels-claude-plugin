@@ -29,6 +29,7 @@ Chame `perfil_instagram` antes da primeira análise ou criação de Instagram da
 | Concorrentes, referências | `pesquisar_concorrente` (contas profissionais), `posts_hashtag` |
 | Leads gerados | `resumo_leads` (totais) e, se pedir nomes, `listar_leads` (aceita `listaId`) |
 | Listas e tamanho das listas | `listar_listas`; quantidade de contatos por lista: `listar_leads` com `listaId` ou `quantidadeContatosListaGatilho` em `listar_automacoes` |
+| Criar uma lista nova | `listar_listas` para ver se já existe uma com esse nome → `criar_lista` com `nome` (e `tipo`, se o usuário pedir). A lista nasce vazia. |
 | Resultado das automações do Instagram | `contatos_instagram` |
 | Criar post ou carrossel | `listar_midias` → `renderizar_arte` (prévia) → `publicar_instagram` com `previaId` — ver skill `criar-post` |
 | Publicar arte ou vídeo já pronto | `preparar_upload_midia` → `previsualizar_post` (prévia) → `publicar_instagram` com `previaId` |
@@ -56,7 +57,7 @@ Se uma ferramenta da tabela não aparecer para você, a conta está com uma vers
 - Não afirme "melhor horário de abertura de e-mail" sem dado: `metricas_campanhas` mostra resultado por campanha, não por hora. Para descobrir, varie o horário entre campanhas e compare.
 
 ## Ações que mudam algo fora do chat
-`publicar_instagram`, `responder_comentario`, `criar_automacao`, `editar_automacao`, `alterar_status_automacao`, `criar_template_email`, `atualizar_template_email`, `agendar_campanha_email` e `cancelar_publicacao` só funcionam com `confirmadoPeloUsuario=true`.
+`publicar_instagram`, `responder_comentario`, `criar_automacao`, `editar_automacao`, `alterar_status_automacao`, `criar_template_email`, `atualizar_template_email`, `agendar_campanha_email`, `criar_lista` e `cancelar_publicacao` só funcionam com `confirmadoPeloUsuario=true`.
 
 1. Monte a configuração final e mostre ao usuário: o texto exato, a arte, o público ou lista, o horário (diga o fuso) e se fica ativa ou em rascunho.
 2. Espere um "sim" explícito para **aquela** configuração. Aprovação de uma ação não vale para a próxima. Pedidos como "manda para a lista de testes" valem como aprovação só para esse envio de teste.
