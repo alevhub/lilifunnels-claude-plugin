@@ -77,6 +77,10 @@ Logo depois de agendar, chame `consultar_automacao` com o id devolvido e confira
 
 ## 10. Instagram + e-mail
 Quando o lead vem de comentário ou Direct:
+
+- **Um e-mail de entrega só:** ele cabe na própria automação do Instagram (passo `ACAO` depois da captura, `tipoCanal: "SEQUENCIA"`), sem fluxo na lista. Siga a skill `automacao-comentarios`, seção "Instagram + e-mail".
+- **Sequência de vários e-mails**, ou uma lista que recebe leads de outras entradas: use o fluxo da lista, pelos passos abaixo. São duas automações, e cada uma ocupa uma vaga do plano.
+
 1. Crie o(s) template(s) de e-mail (seção 3).
 2. Crie o `FLUXO` de e-mail com `idListaGatilho` = lista onde o lead vai entrar, `ENTRADA_LISTA` → `ACAO` (entrega do material) → `ESPERA` → próximos e-mails. Ative e confira.
 3. Crie a automação do Instagram (skill `automacao-comentarios`) com a coleta do e-mail e o passo `ATRIBUIR_LISTA` para essa lista, com `dispararAutomacoesDaLista=true`, senão o e-mail não sai.
