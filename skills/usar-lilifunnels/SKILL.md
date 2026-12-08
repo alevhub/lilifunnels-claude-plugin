@@ -8,6 +8,8 @@ description: Guia de uso do conector Lilifunnels: qual ferramenta usar para cada
 O conector Lilifunnels dá acesso à conta profissional do Instagram, aos leads, às listas, às automações (Instagram e e-mail), às campanhas e à assinatura da empresa conectada. Fale com o usuário em português do Brasil, sem jargão técnico (nada de "MCP", "API", "endpoint" na conversa).
 
 ## Por onde começar
+O Lilifunnels não é só Instagram: cobre funis e campanhas de e-mail, resultados dos e-mails, listas, leads, automações, Instagram, YouTube e TikTok. Se a pessoa acabou de conectar, cumprimenta sem pedido ou pergunta o que dá para fazer, siga a skill `comecar` (cardápio com o que a conta já tem e uma pergunta sobre por onde começar). Não puxe o assunto para o Instagram por conta própria.
+
 Chame `perfil_instagram` antes da primeira análise ou criação de Instagram da conversa. Pedidos só de e-mail, listas ou leads não dependem dele.
 
 **Instagram não conectado** (`conectado=false`): pare o pedido que envolve o Instagram e diga ao usuário, em uma ou duas frases, que a conta ainda não tem o Instagram ligado ao Lilifunnels. Mostre o `linkConexao` como link clicável e explique o passo: entrar no painel, conectar a conta profissional do Instagram (Criador ou Empresa) e voltar aqui. Ofereça seguir com o que não depende do Instagram (leads, listas, e-mail) enquanto isso. Se outra ferramenta responder "Instagram nao conectado", faça o mesmo com o link que vier na mensagem.

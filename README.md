@@ -1,8 +1,12 @@
 # Lilifunnels
 
-Conecte o Instagram da sua empresa ao Claude e deixe a Lili cuidar do que toma o seu tempo: entender o que funciona no perfil, criar posts na sua identidade visual, publicar ou agendar, responder quem comenta e transformar comentários em leads.
+Conecte o Lilifunnels ao Claude e monte o seu funil conversando: listas, funis e campanhas de e-mail, resultados dos e-mails, automações que transformam comentários do Instagram em leads, e o Instagram em si (diagnóstico, posts na sua identidade visual, publicação e agendamento).
 
 ## O que você pode pedir
+- "O que dá para fazer?" — o cardápio completo, com o que a sua conta já tem configurado e por onde começar.
+- "Monta um funil de boas-vindas para quem entrar na lista" — lista, sequência de e-mails e automação que envia sozinha.
+- "Como foram meus e-mails este mês?" — enviados, entregues, aberturas e cliques de cada campanha e automação.
+- "Cria uma lista para os inscritos do webinar" — listas e leads organizados.
 - "Faça um diagnóstico do meu Instagram" — métricas, melhores posts, público e o que fazer nas próximas semanas.
 - "Me dá ideias de posts para este mês" e "Cria um carrossel sobre..." — com texto escrito para o seu público e arte pronta, mostrada numa prévia do post antes de qualquer publicação.
 - "Agenda esse post para sexta às 18h" — publicação e agendamento no Instagram (inclusive vários posts e Reels de teste), sempre com a sua aprovação.
@@ -12,6 +16,7 @@ Conecte o Instagram da sua empresa ao Claude e deixe a Lili cuidar do que toma o
 - "Como estão meus leads?" e "Quanto falta do meu teste?" — leads, listas e situação da assinatura.
 
 ## Skills incluídas
+- **comecar**: boas-vindas com o cardápio do que dá para fazer e o que a conta já tem configurado.
 - **usar-lilifunnels**: qual ferramenta usar para cada pedido, regras de métricas e confirmações.
 - **diagnostico-instagram**: diagnóstico do perfil com números da própria conta e ações para as próximas semanas.
 - **criar-post**: texto, arte na identidade da marca, prévia, aprovação e publicação ou agendamento.
@@ -34,7 +39,7 @@ No Claude (web e desktop): Customize > Plugins > adicionar marketplace `alevhous
 ## Como começar
 1. Crie sua conta em https://www.lilifunnels.com e conecte o Instagram profissional.
 2. Instale o plugin e conecte o conector **Lilifunnels**: você faz login no Lilifunnels e escolhe a empresa.
-3. Peça ao Claude um diagnóstico do seu perfil.
+3. Pergunte ao Claude "o que dá para fazer?" ou escolha um dos atalhos do Lilifunnels no menu do chat (Começar, Montar um funil de e-mail, Ver os resultados dos e-mails e outros).
 
 Nada é publicado, respondido ou automatizado sem a sua confirmação no chat.
 
