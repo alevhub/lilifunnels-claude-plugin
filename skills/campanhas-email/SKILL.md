@@ -30,7 +30,7 @@ Para escolher tom, formato, tamanho do assunto e fugir da aba Promoções, escre
 2. Monte para `criar_template_email`:
    - `titulo` interno com campanha e posição (ex.: "Fim de ano - E1 Abertura").
    - `subject` curto (até ~50 caracteres), específico, com curiosidade, número ou prazo. Ofereça 2–3 opções e diga qual recomenda e por quê. O nome do produto sozinho no assunto rende pouco.
-   - **Como a campanha monta o e-mail:** o corpo enviado é o `bodyTemplate`. Cada linha vira um parágrafo dentro do layout padrão da conta (logo, rodapé e link de descadastro). O campo `html` do template **não é usado em campanhas**; mantenha-o igual ao texto só por compatibilidade.
+   - **Como a campanha monta o e-mail:** o corpo enviado é o `bodyTemplate`. Cada linha vira um parágrafo dentro do layout padrão da conta (logo, rodapé e link de descadastro). Mantenha o campo `html` igual ao texto: assim o corpo fica como você escreveu, uma ideia por linha. (Se o `html` vier diferente do texto e com tags, a versão nova do conector usa o `html` como corpo, numa linha só.) O logo da empresa entra sozinho no topo: não coloque o logo no texto.
    - `bodyTemplate`: uma ideia por linha (`\n`). Pode usar HTML simples dentro da linha: `<strong>` para preço e prazo, `<s>` para o preço antigo e um link como botão: `<a href="URL" style="display:inline-block;background:#673de6;color:#ffffff;padding:14px 22px;border-radius:6px;font-weight:bold;text-decoration:none">Texto do botão</a>`. Nada de tabelas ou `<div>` com layout próprio.
    - `formato` HTML.
    - `destinationUrlTemplate` e links com UTM própria por e-mail: `utm_source=email&utm_medium=email&utm_campaign=<campanha>&utm_content=<e1-abertura>`. Assim dá para comparar e-mails e horários no analytics.
@@ -71,6 +71,29 @@ Logo depois de agendar, chame `consultar_automacao` com o id devolvido e confira
 - Aprovação da sequência inteira libera criar os templates; cada agendamento para listas reais ainda segue a regra de confirmação.
 - Uma campanha por e-mail e por lista, com nome padronizado: "<Campanha> - E<n> <tema> - <lista>".
 - Jornada que começa quando o contato entra numa lista (boas-vindas, entrega de material, nutrição) é `FLUXO`, não campanha: `idListaGatilho`, `ENTRADA_LISTA` → `ACAO` (e-mail) → `ESPERA` (`minutosEspera`) → `LEITURA`/`CLIQUE` com caminhos verdadeiro/falso → `TROCA_LISTA` ou próximo e-mail. `notificarListaAnterior=true` envia para quem já está na lista: só com confirmação forte e quantidade estimada.
+
+### Passos que dá para usar num fluxo (sugira os que servem ao objetivo)
+Quem monta um funil raramente sabe que estes passos existem. Ao propor um fluxo, ofereça os que resolvem o objetivo do usuário, um por um, com o porquê em uma frase.
+
+| Passo | O que faz | Quando sugerir |
+|---|---|---|
+| `ENTRADA_LISTA` / `ENTRADA_TAG` | Primeiro passo: marca o início (lista em `idListaGatilho`, tag em `idTagGatilho`) | Sempre, no começo |
+| `ACAO` | Envia o e-mail `idTemplate` | Cada e-mail da sequência |
+| `ESPERA` | Pausa `minutosEspera` (1440 = 1 dia) | Entre e-mails; **sempre antes** de `LEITURA`/`CLIQUE` |
+| `LEITURA` | Abriu o e-mail? Sim → `proximoPassoSeVerdadeiro`; não → `proximoPassoSeFalso`. `idPassoReferencia` aponta o e-mail (sem ele, vale o último da automação) | Reenviar com outro assunto para quem não abriu |
+| `CLIQUE` | Clicou no link do e-mail? Mesmos caminhos | Separar interessados; lembrete para quem não clicou |
+| `TROCA_LISTA` | Coloca a pessoa em `novaLista`. Lista EXCLUSIVA tira da exclusiva anterior; LIVRE soma. Não inicia os fluxos da lista nova | Mover quem clicou para "Interessados", quem terminou para "Concluíram" |
+| `ADICIONAR_TAG` / `REMOVER_TAG` | Marca ou desmarca a tag `tagId` (de `listar_tags`, ou nova com `criar_tag`) | Registrar interesse ("clicou-oferta") para filtrar campanhas depois |
+| `POSSUI_TAG` | Tem a tag? Caminhos verdadeiro e falso (os dois obrigatórios) | Pular quem já comprou antes do e-mail de venda |
+| `WHATSAPP` | Envia o template de WhatsApp `idTemplate` (criado no painel) | Lembrete de evento, só se a conta usa WhatsApp no Lilifunnels |
+
+A verificação de `LEITURA` e `CLIQUE` é feita no momento em que o passo roda: sem uma `ESPERA` antes, quase todo mundo cai em "não abriu". Antes de criar uma tag, confira em `listar_tags` se já existe uma com o mesmo sentido; tag nova sai de `criar_tag`, com o nome aprovado pelo usuário (curto, em minúsculas, com hífen: "clicou-oferta", "cliente").
+
+Combinações prontas para sugerir:
+- **Quem não abriu:** `ACAO` (e-mail 1) → `ESPERA` 2 dias → `LEITURA` → não: `ACAO` (mesmo conteúdo, outro assunto); sim: segue a sequência.
+- **Quem clicou:** `ACAO` (e-mail com a oferta) → `ESPERA` 1 dia → `CLIQUE` → sim: `TROCA_LISTA` "Interessados" ou `ADICIONAR_TAG`; não: `ACAO` lembrete.
+- **Não vender para quem já comprou:** `POSSUI_TAG` "cliente" → não: `ACAO` oferta; sim: pula para o e-mail seguinte da sequência (os dois caminhos são obrigatórios).
+- **Formulário em etapas:** veja a skill `formularios` (lista de quem começou e de quem concluiu).
 
 ## 9. Resultado
 `metricas_campanhas` com período e, se quiser, `campanhaId`: enviados, entregues, aberturas e cliques por canal. Calcule as taxas em código (abertura = aberturas ÷ entregues; clique = cliques ÷ entregues), compare os e-mails da sequência entre si e lembre que abertura é subestimada (bloqueio de imagens). Vendas e cliques por e-mail exato vêm das UTMs no analytics do site.
