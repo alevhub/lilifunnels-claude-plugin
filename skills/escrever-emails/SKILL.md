@@ -8,7 +8,7 @@ description: Escreve e-mails de marketing no estilo que a pessoa escolher (tom, 
 Esta skill escreve. Criar templates, testar e agendar é com a skill `campanhas-email`. Fale sem jargão técnico.
 
 ## 1. Pergunte o estilo antes de escrever
-Se a pessoa ainda não disse, pergunte de uma vez (uma pergunta por item, com opções clicáveis quando houver essa ferramenta). Pule o que ela já respondeu ou o que estiver salvo como preferência.
+Antes de perguntar, chame `obter_memoria_negocio`: `comunicacao` (tom, tratamento, assinatura), `personas`, `produtos` e a seção `guia-email` já podem responder boa parte. Se a pessoa ainda não disse, pergunte de uma vez o que faltar (uma pergunta por item, com opções clicáveis quando houver essa ferramenta). Pule o que ela já respondeu ou o que estiver salvo.
 
 1. **Objetivo**: vender uma oferta · nutrir e criar confiança · avisar uma novidade · reativar quem sumiu.
 2. **Tom**:
@@ -25,7 +25,7 @@ Se a pessoa ainda não disse, pergunte de uma vez (uma pergunta por item, com op
 5. **Envio**: e-mail avulso ou sequência (quantos e até quando).
 6. **Caixa de entrada**: priorizar a Principal (aceita menos elementos de venda) ou aceitar Promoções (pode ter botão e preço em destaque).
 
-Ao final, ofereça salvar as escolhas como preferência para as próximas vezes. Só salve se a pessoa disser que sim.
+Ao final, ofereça gravar as escolhas na memória do negócio (`salvar_memoria_negocio`: `comunicacao` e, para formato e regras, a seção `guia-email`), para as próximas vezes. Só grave se a pessoa disser que sim.
 
 Antes de mostrar, releia cada e-mail em voz alta: se parecer anúncio ou lista de frases, reescreva em parágrafos.
 Frases que falam pela pessoa ("dezembro sempre me deixa pensativa") são sugestão: avise que ela pode trocar por uma história real dela.
@@ -48,6 +48,7 @@ Frases que falam pela pessoa ("dezembro sempre me deixa pensativa") são sugest�
 - Cada linha do texto vira um parágrafo, dentro do layout da conta (logo, rodapé, descadastro). Não monte layout próprio.
 - Dá para usar `<strong>`, `<s>` e links. Botão é um link com estilo: `<a href="URL" style="display:inline-block;background:#673de6;color:#ffffff;padding:14px 22px;border-radius:6px;font-weight:bold;text-decoration:none">Texto</a>`. No formato *carta*, use só link no texto: `<a href="URL">dá uma olhada aqui</a>`.
 - Nome do contato: `{{nome}}`. Confira no e-mail de teste se o nome aparece. Se chegar "{{nome}}" escrito, troque a saudação por "Oi!".
+- Resposta de formulário: `{{resposta.<id do campo>}}` traz o que a pessoa respondeu (opções saem com o rótulo), inclusive de quem começou e não terminou. Use só em fluxos de listas de formulário, onde a resposta existe; sem resposta, o trecho fica vazio.
 - Todo link leva UTM própria por e-mail (`utm_content=e1`, `e2`…).
 
 ## 5. Para fugir da aba Promoções
