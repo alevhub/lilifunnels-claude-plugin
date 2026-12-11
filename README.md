@@ -53,4 +53,4 @@ Nada é publicado, respondido ou automatizado sem a sua confirmação no chat.
 ## Dados
 O plugin acessa, pelo conector `api.lilifunnels.com`, os dados da conta Lilifunnels que você autorizar: métricas e posts do Instagram conectado, comentários, leads, listas, tags, formulários e suas respostas, automações e mídias. Imagens geradas para posts ficam temporariamente no armazenamento do Lilifunnels para a publicação. O plugin não guarda dados por conta própria. 
 - Política de privacidade: https://www.lilifunnels.com/privacy-policy
-- Termos de uso: https://www.lilifunnels.com/terms
+- Termos de uso: https://www.lilifunnels.com/term
