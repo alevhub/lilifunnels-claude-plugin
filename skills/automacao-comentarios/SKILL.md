@@ -1,6 +1,6 @@
 ---
 name: automacao-comentarios
-description: Cria automações do Lilifunnels que respondem comentários com palavra-chave e levam a pessoa ao Direct (link, captura de e-mail, lista, e-mail de entrega). Use quando o usuário pedir "comenta X que eu te mando", automação de comentário, Direct automático ou captura de leads pelo Instagram.
+description: "Cria automações do Lilifunnels que respondem comentários com palavra-chave e levam a pessoa ao Direct (link, captura de e-mail, lista, e-mail de entrega). Use quando o usuário pedir \"comenta X que eu te mando\", automação de comentário, Direct automático ou captura de leads pelo Instagram."
 ---
 
 # Lilifunnels · Automação de comentários

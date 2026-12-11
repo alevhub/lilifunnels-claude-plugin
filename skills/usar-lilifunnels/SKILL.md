@@ -1,6 +1,6 @@
 ---
 name: usar-lilifunnels
-description: Guia de uso do conector Lilifunnels: qual ferramenta usar para cada pedido, regras de métricas, confirmações e fluxos de publicação, e-mail e assinatura. Use em qualquer pedido que envolva o Instagram, leads, automações, campanhas ou a assinatura do Lilifunnels.
+description: "Guia de uso do conector Lilifunnels: qual ferramenta usar para cada pedido, regras de métricas, confirmações e fluxos de publicação, e-mail e assinatura. Use em qualquer pedido que envolva o Instagram, leads, automações, campanhas ou a assinatura do Lilifunnels."
 ---
 
 # Lilifunnels · Como usar o conector

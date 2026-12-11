@@ -1,6 +1,6 @@
 ---
 name: escrever-emails
-description: Escreve e-mails de marketing no estilo que a pessoa escolher (tom, formato, tamanho do assunto, avulso ou sequência), com cuidado para não cair na aba Promoções. Use quando pedirem para escrever, reescrever ou melhorar e-mails, assuntos ou uma sequência antes de enviar pelo Lilifunnels.
+description: "Escreve e-mails de marketing no estilo que a pessoa escolher (tom, formato, tamanho do assunto, avulso ou sequência), com cuidado para não cair na aba Promoções. Use quando pedirem para escrever, reescrever ou melhorar e-mails, assuntos ou uma sequência antes de enviar pelo Lilifunnels."
 ---
 
 # Lilifunnels · Escrever e-mails

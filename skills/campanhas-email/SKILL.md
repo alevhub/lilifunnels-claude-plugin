@@ -1,6 +1,6 @@
 ---
 name: campanhas-email
-description: Cria, testa, agenda, confere, corrige e mede campanhas e sequências de e-mail do Lilifunnels, inclusive e-mails disparados por leads do Instagram. Use quando o usuário pedir e-mail para a lista, campanha, promoção, sequência, lembrete, último dia, reenvio, mudar horário ou ver resultado dos e-mails.
+description: "Cria, testa, agenda, confere, corrige e mede campanhas e sequências de e-mail do Lilifunnels, inclusive e-mails disparados por leads do Instagram. Use quando o usuário pedir e-mail para a lista, campanha, promoção, sequência, lembrete, último dia, reenvio, mudar horário ou ver resultado dos e-mails."
 ---
 
 # Lilifunnels · Campanhas e sequências de e-mail

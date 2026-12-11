@@ -1,6 +1,6 @@
 ---
 name: criar-post
-description: Cria posts e carrosséis de Instagram com o Lilifunnels, do texto à arte na identidade da marca, com prévia, aprovação, publicação ou agendamento. Use quando o usuário pedir um post, carrossel, capa, legenda ou para publicar ou agendar no Instagram.
+description: "Cria posts e carrosséis de Instagram com o Lilifunnels, do texto à arte na identidade da marca, com prévia, aprovação, publicação ou agendamento. Use quando o usuário pedir um post, carrossel, capa, legenda ou para publicar ou agendar no Instagram."
 ---
 
 # Lilifunnels · Criar post

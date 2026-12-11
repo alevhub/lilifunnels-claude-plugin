@@ -1,6 +1,6 @@
 ---
 name: diagnostico-instagram
-description: Diagnóstico do Instagram com o Lilifunnels: o que está funcionando, o que não está, melhores e piores posts, público e as ações das próximas semanas. Use quando o usuário pedir análise, checkup ou diagnóstico do perfil, ou perguntar como estão os posts.
+description: "Diagnóstico do Instagram com o Lilifunnels: o que está funcionando, o que não está, melhores e piores posts, público e as ações das próximas semanas. Use quando o usuário pedir análise, checkup ou diagnóstico do perfil, ou perguntar como estão os posts."
 ---
 
 # Lilifunnels · Diagnóstico do Instagram

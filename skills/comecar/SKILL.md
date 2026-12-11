@@ -1,6 +1,6 @@
 ---
 name: comecar
-description: Boas-vindas do Lilifunnels: mostra o cardápio do que dá para fazer (funil de e-mail, campanhas, resultados dos e-mails, listas e leads, automações do Instagram, Instagram, YouTube, TikTok, memória do negócio e oportunidades) com o que a conta já tem configurado, e pergunta por onde começar. Use quando a pessoa acabou de conectar o Lilifunnels, cumprimenta sem pedido ("oi", "e agora?"), ou pergunta o que dá para fazer, como começar ou para que serve.
+description: "Boas-vindas do Lilifunnels: mostra o cardápio do que dá para fazer (funil de e-mail, campanhas, resultados dos e-mails, listas e leads, automações do Instagram, Instagram, YouTube, TikTok, memória do negócio e oportunidades) com o que a conta já tem configurado, e pergunta por onde começar. Use quando a pessoa acabou de conectar o Lilifunnels, cumprimenta sem pedido (\"oi\", \"e agora?\"), ou pergunta o que dá para fazer, como começar ou para que serve."
 ---
 
 # Lilifunnels · Começar

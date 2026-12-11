@@ -1,6 +1,6 @@
 ---
 name: formularios
-description: Cria e acompanha formulários de captura do Lilifunnels (uma tela ou em etapas, com caminhos por resposta) que colocam quem responde numa lista e iniciam o funil ao concluir, inclusive a separação entre quem começou e quem terminou. Use quando o usuário pedir formulário, inscrição, cadastro, quiz, pesquisa, aplicação, página de captura ou quiser ver as respostas de um formulário.
+description: "Cria e acompanha formulários de captura do Lilifunnels (uma tela ou em etapas, com caminhos por resposta) que colocam quem responde numa lista e iniciam o funil ao concluir, inclusive a separação entre quem começou e quem terminou. Use quando o usuário pedir formulário, inscrição, cadastro, quiz, pesquisa, aplicação, página de captura ou quiser ver as respostas de um formulário."
 ---
 
 # Lilifunnels · Formulários de captura
